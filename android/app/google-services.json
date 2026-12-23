@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "30426502896",
+    "project_id": "surdurulebilir-kampus",
+    "storage_bucket": "surdurulebilir-kampus.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30426502896:android:2b18717008e46b91fed435",
+        "android_client_info": {
+          "package_name": "com.imu.yesiladim"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4SwG8nVC9VMfWczkzNe-zgYnsnCgwcEw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
